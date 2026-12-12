@@ -67,6 +67,7 @@
 - **[TensorFlow Robotics](https://www.tensorflow.org/)** - Tools and libraries for integrating machine learning with robotics.
 - **[PyTorch Robotics Frameworks](https://pytorch.org/)** - Frameworks and libraries for deep learning in robotics.
 - **[DeepMind Control Suite](https://www.deepmind.com/open-source/control-suite)** - A set of benchmarks for reinforcement learning in robotics.
+- **[Kalanos Grader](https://github.com/KalanosAI/kalanos)** - An open-source tool for auditing robot recordings locally before policy training.
 - **[RoboBrain](http://robobrain.me/)** - A cloud-based knowledge engine for robots.
 - **[RLlib](https://docs.ray.io/en/latest/rllib.html)** - A scalable reinforcement learning library for robotics.
 
