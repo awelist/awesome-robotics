@@ -45,6 +45,9 @@
 - **[PID Control Resources](https://pidlab.com/)** - A guide to implementing PID controllers in robotics.
 - **[Simulink Robotics Toolbox](https://www.mathworks.com/solutions/robotics.html)** - A toolset for designing and testing control systems.
 - **[Open Dynamic Robot Initiative](https://open-dynamic-robot-initiative.github.io/)** - Open-source resources for dynamic control in robotics.
+- **[Q-NSAI Constraint Bench](https://github.com/ofraMesseJ/qnsai-constraint-bench)** - Zero-dependency Rust and C-ABI FFI neuro-symbolic safety-envelope verifier and QUBO optimizer for real-time robotics control loops and ROS 2 wrappers.
+- 
+
 
 ## Robotics Frameworks and Libraries
 
