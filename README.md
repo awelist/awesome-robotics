@@ -38,6 +38,7 @@
 - **[CoppeliaSim (formerly V-REP)](https://www.coppeliarobotics.com/)** - A versatile robotics simulation framework.
 - **[PyBullet](https://pybullet.org/)** - A Python module for physics simulation of robotics and machine learning.
 - **[Mujoco](http://www.mujoco.org/)** - A high-performance simulator for control and robotics research.
+- **[itwalks](https://github.com/abdumutalipabay0/itwalks)** - An open-source tool that finds a walking gait for small legged robots in MuJoCo and tests it before anything is built.
 
 ## Control Systems
 
